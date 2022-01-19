@@ -4,10 +4,6 @@
 [![NPM Version][npm-version-image]][npm-url]
 [![NPM Downloads][npm-downloads-image]][npm-url]
 [![Node.js Version][node-image]][node-url]
-[![Build Status][travis-image]][travis-url]
-[![Dependency Status][dependencies-image]][dependencies-url]
-[![Coverage Status][coveralls-image]][coveralls-url]
-
 [![NPM][npm-image]][npm-url]
 
 connect-session-knex is an [express-session](https://github.com/expressjs/session) store backed by PostgreSQL, MySQL, MariaDB, MSSQL, Oracle or SQLite3, via the [knex.js](http://knexjs.org/) library.
@@ -70,16 +66,8 @@ If a knex instance is not provided, this module will attempt to create a sqlite3
 [npm-url]: https://npmjs.org/package/connect-session-knex
 [travis-image]: https://img.shields.io/travis/gx0r/connect-session-knex/master.svg
 [travis-url]: https://travis-ci.org/gx0r/connect-session-knex
-[dependencies-image]: https://david-dm.org/gx0r/connect-session-knex.svg?style=flat
-[dependencies-url]: https://david-dm.org/gx0r/connect-session-knex
-[coveralls-image]: https://img.shields.io/coveralls/gx0r/connect-session-knex/master.svg
-[coveralls-url]: https://coveralls.io/r/gx0r/connect-session-knex?branch=master
 [node-image]: https://img.shields.io/node/v/connect-session-knex.svg
 [node-url]: http://nodejs.org/download/
-[gitter-join-chat-image]: https://badges.gitter.im/Join%20Chat.svg
-[gitter-channel-url]: https://gitter.im/gx0r/connect-session-knex
-[express-session-url]: https://github.com/expressjs/session
-[io-url]: https://iojs.org
 
 ## Testing
 
