@@ -1,51 +1,48 @@
 {
   "name": "connect-session-knex",
+  "version": "6.0.0",
   "description": "A knex.js session store for Express and Connect",
-  "version": "5.0.0",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "engines": {
-    "node": ">=18"
+  "homepage": "https://github.com/gx0r/connect-session-knex",
+  "bugs": {
+    "url": "https://github.com/gx0r/connect-session-knex/issues"
+  },
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:gx0r/connect-session-knex.git"
   },
   "files": [
     "dist/**/*",
     "src/**/*"
   ],
-  "repository": {
-    "type": "git",
-    "url": "git@github.com:gx0r/connect-session-knex.git"
-  },
-  "bugs": {
-    "url": "https://github.com/gx0r/connect-session-knex/issues"
-  },
-  "homepage": "https://github.com/gx0r/connect-session-knex",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc",
-    "example": "node examples/example-mjs.mjs",
-    "test": "NODE_OPTIONS=--enable-source-maps node --test",
-    "lint": "eslint src/ src/",
-    "lint-fix": "eslint --fix src/ test/"
-  },
-  "license": "ISC",
-  "dependencies": {
-    "knex": "3"
+    "prepare": "tsc",
+    "test": "node --enable-source-maps --test",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "devDependencies": {
-    "@eslint/js": "^9.4.0",
-    "@types/express": "^4.17.21",
-    "@types/express-session": "^1.18.0",
-    "@types/node": "^20.14.2",
-    "@typescript-eslint/eslint-plugin": "^7.12.0",
-    "@typescript-eslint/parser": "^7.12.0",
-    "eslint": "^8.57.0",
-    "eslint-config-prettier": "^9.1.0",
-    "express": "^4.18.2",
+    "@types/express-session": "^1.19.0",
+    "@types/node": "^26.6.12",
+    "express": "^5.3.0",
     "express-session": "^1.18.0",
-    "globals": "^15.3.0",
-    "mysql": "^2.18.1",
-    "pg": "^8.11.3",
-    "prettier": "^3.3.1",
-    "sqlite3": "^5.1.6",
-    "typescript": "^5.4.5"
+    "knex": "^3.3.0",
+    "mysql2": "^3.27.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "pg": "^8.23.1",
+    "sqlite3": "^6.0.1",
+    "typescript": "^7.1.2"
+  },
+  "peerDependencies": {
+    "express-session": "^1.18.0",
+    "knex": "^3.3.0"
+  },
+  "engines": {
+    "node": ">=26"
   }
 }
