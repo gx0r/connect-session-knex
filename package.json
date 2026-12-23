@@ -3,9 +3,6 @@
   "version": "6.0.0",
   "description": "A knex.js session store for Express and Connect",
   "homepage": "https://github.com/gx0r/connect-session-knex",
-  "bugs": {
-    "url": "https://github.com/gx0r/connect-session-knex/issues"
-  },
   "license": "ISC",
   "repository": {
     "type": "git",
